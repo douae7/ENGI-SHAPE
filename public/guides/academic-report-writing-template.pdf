@@ -1,0 +1,110 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+4 0 obj
+<< /Length 2110 >>
+stream
+BT
+/F2 16 Tf
+1 0 0 1 54 748 Tm
+(Academic & PFE Report Structure Template) Tj
+/F1 10 Tf
+1 0 0 1 54 728 Tm
+(Engineering Report Blueprint, Abstract Formula & Verification Checklist) Tj
+/F1 9 Tf
+1 0 0 1 54 714 Tm
+(EngiShape Structured Learning Resource — Built-in Reference Guide \(Verify institutional criteria when required\)) Tj
+/F1 10 Tf
+1 0 0 1 54 700 Tm
+(------------------------------------------------------------------------------------) Tj
+/F1 10 Tf
+1 0 0 1 54 686 Tm
+() Tj
+/F2 12 Tf
+1 0 0 1 54 672 Tm
+(1. Standard Engineering Report Anatomy) Tj
+/F1 10 Tf
+1 0 0 1 54 655 Tm
+(1\) Title Page & Executive Abstract \(Context -> Problem -> Method -> Quantitative) Tj
+/F1 10 Tf
+1 0 0 1 54 641 Tm
+(Result -> Conclusion in 180-250 words\).) Tj
+/F1 10 Tf
+1 0 0 1 54 627 Tm
+(2\) Introduction & Objectives \(motivation, scope boundaries, explicit engineering) Tj
+/F1 10 Tf
+1 0 0 1 54 613 Tm
+(constraints\).) Tj
+/F1 10 Tf
+1 0 0 1 54 599 Tm
+(3\) Literature / State-of-the-Art Review \(comparative synthesis, not isolated) Tj
+/F1 10 Tf
+1 0 0 1 54 585 Tm
+(summaries\).) Tj
+/F1 10 Tf
+1 0 0 1 54 571 Tm
+(4\) System Architecture & Methodology \(equations, block diagrams, reproducible) Tj
+/F1 10 Tf
+1 0 0 1 54 557 Tm
+(parameters\).) Tj
+/F1 10 Tf
+1 0 0 1 54 543 Tm
+(5\) Experimental Validation & Discussion \(tables, error bounds, limitations\).) Tj
+/F1 10 Tf
+1 0 0 1 54 529 Tm
+(6\) Conclusion & Future Work \(verified takeaways mapped back to initial) Tj
+/F1 10 Tf
+1 0 0 1 54 515 Tm
+(objectives\).) Tj
+/F1 10 Tf
+1 0 0 1 54 501 Tm
+() Tj
+/F2 12 Tf
+1 0 0 1 54 487 Tm
+(2. Pre-Submission Quality Checklist) Tj
+/F1 10 Tf
+1 0 0 1 54 470 Tm
+(- Every figure and table has a numbered caption and is explicitly referenced in) Tj
+/F1 10 Tf
+1 0 0 1 54 456 Tm
+(body prose.) Tj
+/F1 10 Tf
+1 0 0 1 54 442 Tm
+(- All units \(SI\), abbreviations, and symbols are defined at first mention.) Tj
+/F1 10 Tf
+1 0 0 1 54 428 Tm
+(- Claims about performance cite measured benchmarks or published literature rather) Tj
+/F1 10 Tf
+1 0 0 1 54 414 Tm
+(than vague adjectives.) Tj
+1 0 0 1 54 34 Tm /F1 8 Tf (EngiShape Educational Guide | Page 1 of 1) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Type /Catalog /Pages 3 0 R >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000000154 00000 n 
+0000000211 00000 n 
+0000002373 00000 n 
+0000002509 00000 n 
+trailer
+<< /Size 7 /Root 6 0 R >>
+startxref
+2558
+%%EOF

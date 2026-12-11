@@ -1,0 +1,333 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerified() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function isVerifiedOwner(userId) {
+      return isVerified() && request.auth.uid == userId;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isStringList(list, maxLen) {
+      return list is list && list.size() <= maxLen && (list.size() == 0 || list[0] is string);
+    }
+
+    function isValidProfile(data, userId) {
+      return data.keys().hasAll(['uid', 'fullName', 'onboardingCompleted', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly([
+          'uid', 'fullName', 'email', 'country', 'university', 'engineeringSchool',
+          'specialization', 'academicLevel', 'academicYear', 'graduationYear',
+          'preferredLanguage', 'technicalSkills', 'softSkills', 'managerialSkills',
+          'skillProficiencies', 'interests', 'desiredIndustry', 'careerGoals',
+          'skillsToImprove', 'currentObjective', 'theme', 'onboardingCompleted',
+          'headline', 'bio', 'location', 'github', 'linkedin', 'website',
+          'createdAt', 'updatedAt'
+        ])
+        && data.uid == userId
+        && data.fullName is string && data.fullName.size() >= 1 && data.fullName.size() <= 120
+        && (!('email' in data) || (data.email is string && data.email.size() <= 200))
+        && (!('country' in data) || (data.country is string && data.country.size() <= 100))
+        && (!('university' in data) || (data.university is string && data.university.size() <= 160))
+        && (!('engineeringSchool' in data) || (data.engineeringSchool is string && data.engineeringSchool.size() <= 160))
+        && (!('specialization' in data) || (data.specialization is string && data.specialization.size() <= 120))
+        && (!('academicLevel' in data) || (data.academicLevel is string && data.academicLevel.size() <= 80))
+        && (!('academicYear' in data) || (data.academicYear is string && data.academicYear.size() <= 60))
+        && (!('graduationYear' in data) || (data.graduationYear is string && data.graduationYear.size() <= 20))
+        && (!('preferredLanguage' in data) || (data.preferredLanguage is string && data.preferredLanguage.size() <= 40))
+        && (!('technicalSkills' in data) || isStringList(data.technicalSkills, 25))
+        && (!('softSkills' in data) || isStringList(data.softSkills, 20))
+        && (!('managerialSkills' in data) || isStringList(data.managerialSkills, 20))
+        && (!('skillProficiencies' in data) || data.skillProficiencies is map)
+        && (!('interests' in data) || isStringList(data.interests, 20))
+        && (!('desiredIndustry' in data) || (data.desiredIndustry is string && data.desiredIndustry.size() <= 120))
+        && (!('careerGoals' in data) || isStringList(data.careerGoals, 15))
+        && (!('skillsToImprove' in data) || isStringList(data.skillsToImprove, 20))
+        && (!('currentObjective' in data) || (data.currentObjective is string && data.currentObjective.size() <= 300))
+        && (!('theme' in data) || data.theme in ['light', 'dark'])
+        && data.onboardingCompleted is bool
+        && (!('headline' in data) || (data.headline is string && data.headline.size() <= 200))
+        && (!('bio' in data) || (data.bio is string && data.bio.size() <= 2000))
+        && (!('location' in data) || (data.location is string && data.location.size() <= 120))
+        && (!('github' in data) || (data.github is string && data.github.size() <= 300))
+        && (!('linkedin' in data) || (data.linkedin is string && data.linkedin.size() <= 300))
+        && (!('website' in data) || (data.website is string && data.website.size() <= 300))
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidProgress(data, userId) {
+      return data.keys().hasAll(['ownerId', 'updatedAt'])
+        && data.keys().hasOnly([
+          'ownerId', 'completedSkillIds', 'completedStepKeys',
+          'completedChallengeIds', 'completedRoadmapStages', 'customObjectives', 'updatedAt'
+        ])
+        && data.ownerId == userId
+        && (!('completedSkillIds' in data) || isStringList(data.completedSkillIds, 50))
+        && (!('completedStepKeys' in data) || isStringList(data.completedStepKeys, 120))
+        && (!('completedChallengeIds' in data) || isStringList(data.completedChallengeIds, 50))
+        && (!('completedRoadmapStages' in data) || isStringList(data.completedRoadmapStages, 20))
+        && (!('customObjectives' in data) || isStringList(data.customObjectives, 30))
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidDocument(data, userId) {
+      return data.keys().hasAll(['ownerId', 'title', 'docType', 'content', 'status', 'wordCount', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly([
+          'ownerId', 'title', 'docType', 'content', 'improvedContent', 'status',
+          'wordCount', 'checklistCompleted', 'createdAt', 'updatedAt'
+        ])
+        && data.ownerId == userId
+        && data.title is string && data.title.size() >= 1 && data.title.size() <= 200
+        && data.docType is string && data.docType.size() >= 1 && data.docType.size() <= 80
+        && data.content is string && data.content.size() <= 60000
+        && (!('improvedContent' in data) || (data.improvedContent is string && data.improvedContent.size() <= 60000))
+        && data.status in ['Draft', 'In Review', 'Polished', 'Final']
+        && data.wordCount is number && data.wordCount >= 0 && data.wordCount <= 50000
+        && (!('checklistCompleted' in data) || isStringList(data.checklistCompleted, 30))
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidApplication(data, userId) {
+      return data.keys().hasAll(['ownerId', 'company', 'position', 'applicationType', 'status', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly([
+          'ownerId', 'company', 'position', 'applicationType', 'deadline', 'appliedDate',
+          'requiredDocs', 'notes', 'status', 'opportunityId', 'createdAt', 'updatedAt'
+        ])
+        && data.ownerId == userId
+        && data.company is string && data.company.size() >= 1 && data.company.size() <= 160
+        && data.position is string && data.position.size() >= 1 && data.position.size() <= 160
+        && data.applicationType is string && data.applicationType.size() >= 1 && data.applicationType.size() <= 80
+        && (!('deadline' in data) || (data.deadline is string && data.deadline.size() <= 40))
+        && (!('appliedDate' in data) || (data.appliedDate is string && data.appliedDate.size() <= 40))
+        && (!('requiredDocs' in data) || isStringList(data.requiredDocs, 20))
+        && (!('notes' in data) || (data.notes is string && data.notes.size() <= 4000))
+        && data.status in ['Interested', 'Preparing', 'Applied', 'Under Review', 'Interview', 'Accepted', 'Rejected']
+        && (!('opportunityId' in data) || (data.opportunityId is string && data.opportunityId.size() <= 128))
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidSavedOpportunity(data, userId) {
+      return data.keys().hasAll(['ownerId', 'opportunityId', 'title', 'savedAt'])
+        && data.keys().hasOnly(['ownerId', 'opportunityId', 'title', 'organization', 'category', 'deadline', 'savedAt'])
+        && data.ownerId == userId
+        && data.opportunityId is string && data.opportunityId.size() >= 1 && data.opportunityId.size() <= 128
+        && data.title is string && data.title.size() >= 1 && data.title.size() <= 200
+        && (!('organization' in data) || (data.organization is string && data.organization.size() <= 160))
+        && (!('category' in data) || (data.category is string && data.category.size() <= 80))
+        && (!('deadline' in data) || (data.deadline is string && data.deadline.size() <= 40))
+        && data.savedAt is timestamp;
+    }
+
+    function isValidPortfolioEntry(data, userId) {
+      return data.keys().hasAll(['ownerId', 'kind', 'title', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['ownerId', 'kind', 'title', 'organization', 'period', 'description', 'tags', 'link', 'createdAt', 'updatedAt'])
+        && data.ownerId == userId
+        && data.kind in ['skill', 'project', 'internship', 'certification', 'achievement', 'language', 'experience']
+        && data.title is string && data.title.size() >= 1 && data.title.size() <= 160
+        && (!('organization' in data) || (data.organization is string && data.organization.size() <= 160))
+        && (!('period' in data) || (data.period is string && data.period.size() <= 80))
+        && (!('description' in data) || (data.description is string && data.description.size() <= 2500))
+        && (!('tags' in data) || isStringList(data.tags, 15))
+        && (!('link' in data) || (data.link is string && data.link.size() <= 300))
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidResearchProject(data, userId) {
+      return data.keys().hasAll(['ownerId', 'title', 'citationStyle', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly([
+          'ownerId', 'title', 'topic', 'problemStatement', 'researchQuestion',
+          'hypothesis', 'methodology', 'citationStyle', 'completedLessons', 'createdAt', 'updatedAt'
+        ])
+        && data.ownerId == userId
+        && data.title is string && data.title.size() >= 1 && data.title.size() <= 200
+        && (!('topic' in data) || (data.topic is string && data.topic.size() <= 500))
+        && (!('problemStatement' in data) || (data.problemStatement is string && data.problemStatement.size() <= 4000))
+        && (!('researchQuestion' in data) || (data.researchQuestion is string && data.researchQuestion.size() <= 2000))
+        && (!('hypothesis' in data) || (data.hypothesis is string && data.hypothesis.size() <= 3000))
+        && (!('methodology' in data) || (data.methodology is string && data.methodology.size() <= 4000))
+        && data.citationStyle in ['IEEE', 'APA']
+        && (!('completedLessons' in data) || isStringList(data.completedLessons, 20))
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidVenture(data, userId) {
+      return data.keys().hasAll(['ownerId', 'ventureName', 'updatedAt'])
+        && data.keys().hasOnly(['ownerId', 'ventureName', 'problemStatement', 'canvas', 'validationChecklist', 'updatedAt'])
+        && data.ownerId == userId
+        && data.ventureName is string && data.ventureName.size() >= 1 && data.ventureName.size() <= 160
+        && (!('problemStatement' in data) || (data.problemStatement is string && data.problemStatement.size() <= 2000))
+        && (!('canvas' in data) || data.canvas is map)
+        && (!('validationChecklist' in data) || isStringList(data.validationChecklist, 30))
+        && data.updatedAt is timestamp;
+    }
+
+    match /users/{userId} {
+      allow get: if isValidId(userId) && isOwner(userId);
+      allow list: if false;
+      allow create: if isValidId(userId) && isVerifiedOwner(userId)
+        && isValidProfile(incoming(), userId)
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isValidId(userId) && isVerifiedOwner(userId)
+        && isValidProfile(incoming(), userId)
+        && incoming().uid == existing().uid
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'fullName', 'email', 'country', 'university', 'engineeringSchool',
+          'specialization', 'academicLevel', 'academicYear', 'graduationYear',
+          'preferredLanguage', 'technicalSkills', 'softSkills', 'managerialSkills',
+          'skillProficiencies', 'interests', 'desiredIndustry', 'careerGoals',
+          'skillsToImprove', 'currentObjective', 'theme', 'onboardingCompleted',
+          'headline', 'bio', 'location', 'github', 'linkedin', 'website', 'updatedAt'
+        ]);
+      allow delete: if false;
+
+      match /progress/{progressId} {
+        allow get: if isValidId(userId) && isValidId(progressId) && isOwner(userId);
+        allow list: if isValidId(userId) && isOwner(userId) && resource.data.ownerId == request.auth.uid;
+        allow create: if isValidId(userId) && isValidId(progressId) && isVerifiedOwner(userId)
+          && isValidProgress(incoming(), userId)
+          && incoming().updatedAt == request.time;
+        allow update: if isValidId(userId) && isValidId(progressId) && isVerifiedOwner(userId)
+          && isValidProgress(incoming(), userId)
+          && incoming().ownerId == existing().ownerId
+          && incoming().updatedAt == request.time
+          && incoming().diff(existing()).affectedKeys().hasOnly([
+            'completedSkillIds', 'completedStepKeys', 'completedChallengeIds',
+            'completedRoadmapStages', 'customObjectives', 'updatedAt'
+          ]);
+        allow delete: if false;
+      }
+
+      match /documents/{docId} {
+        allow get: if isValidId(userId) && isValidId(docId) && isOwner(userId);
+        allow list: if isValidId(userId) && isOwner(userId) && resource.data.ownerId == request.auth.uid;
+        allow create: if isValidId(userId) && isValidId(docId) && isVerifiedOwner(userId)
+          && isValidDocument(incoming(), userId)
+          && incoming().createdAt == request.time
+          && incoming().updatedAt == request.time;
+        allow update: if isValidId(userId) && isValidId(docId) && isVerifiedOwner(userId)
+          && isValidDocument(incoming(), userId)
+          && incoming().ownerId == existing().ownerId
+          && incoming().createdAt == existing().createdAt
+          && incoming().updatedAt == request.time
+          && incoming().diff(existing()).affectedKeys().hasOnly([
+            'title', 'docType', 'content', 'improvedContent', 'status', 'wordCount', 'checklistCompleted', 'updatedAt'
+          ]);
+        allow delete: if isValidId(userId) && isValidId(docId) && isVerifiedOwner(userId);
+      }
+
+      match /applications/{appId} {
+        allow get: if isValidId(userId) && isValidId(appId) && isOwner(userId);
+        allow list: if isValidId(userId) && isOwner(userId) && resource.data.ownerId == request.auth.uid;
+        allow create: if isValidId(userId) && isValidId(appId) && isVerifiedOwner(userId)
+          && isValidApplication(incoming(), userId)
+          && incoming().createdAt == request.time
+          && incoming().updatedAt == request.time;
+        allow update: if isValidId(userId) && isValidId(appId) && isVerifiedOwner(userId)
+          && isValidApplication(incoming(), userId)
+          && incoming().ownerId == existing().ownerId
+          && incoming().createdAt == existing().createdAt
+          && incoming().updatedAt == request.time
+          && incoming().diff(existing()).affectedKeys().hasOnly([
+            'company', 'position', 'applicationType', 'deadline', 'appliedDate',
+            'requiredDocs', 'notes', 'status', 'opportunityId', 'updatedAt'
+          ]);
+        allow delete: if isValidId(userId) && isValidId(appId) && isVerifiedOwner(userId);
+      }
+
+      match /savedOpportunities/{oppId} {
+        allow get: if isValidId(userId) && isValidId(oppId) && isOwner(userId);
+        allow list: if isValidId(userId) && isOwner(userId) && resource.data.ownerId == request.auth.uid;
+        allow create: if isValidId(userId) && isValidId(oppId) && isVerifiedOwner(userId)
+          && isValidSavedOpportunity(incoming(), userId)
+          && incoming().savedAt == request.time;
+        allow update: if false;
+        allow delete: if isValidId(userId) && isValidId(oppId) && isVerifiedOwner(userId);
+      }
+
+      match /portfolio/{itemId} {
+        allow get: if isValidId(userId) && isValidId(itemId) && isOwner(userId);
+        allow list: if isValidId(userId) && isOwner(userId) && resource.data.ownerId == request.auth.uid;
+        allow create: if isValidId(userId) && isValidId(itemId) && isVerifiedOwner(userId)
+          && isValidPortfolioEntry(incoming(), userId)
+          && incoming().createdAt == request.time
+          && incoming().updatedAt == request.time;
+        allow update: if isValidId(userId) && isValidId(itemId) && isVerifiedOwner(userId)
+          && isValidPortfolioEntry(incoming(), userId)
+          && incoming().ownerId == existing().ownerId
+          && incoming().createdAt == existing().createdAt
+          && incoming().updatedAt == request.time
+          && incoming().diff(existing()).affectedKeys().hasOnly([
+            'kind', 'title', 'organization', 'period', 'description', 'tags', 'link', 'updatedAt'
+          ]);
+        allow delete: if isValidId(userId) && isValidId(itemId) && isVerifiedOwner(userId);
+      }
+
+      match /researchProjects/{projId} {
+        allow get: if isValidId(userId) && isValidId(projId) && isOwner(userId);
+        allow list: if isValidId(userId) && isOwner(userId) && resource.data.ownerId == request.auth.uid;
+        allow create: if isValidId(userId) && isValidId(projId) && isVerifiedOwner(userId)
+          && isValidResearchProject(incoming(), userId)
+          && incoming().createdAt == request.time
+          && incoming().updatedAt == request.time;
+        allow update: if isValidId(userId) && isValidId(projId) && isVerifiedOwner(userId)
+          && isValidResearchProject(incoming(), userId)
+          && incoming().ownerId == existing().ownerId
+          && incoming().createdAt == existing().createdAt
+          && incoming().updatedAt == request.time
+          && incoming().diff(existing()).affectedKeys().hasOnly([
+            'title', 'topic', 'problemStatement', 'researchQuestion',
+            'hypothesis', 'methodology', 'citationStyle', 'completedLessons', 'updatedAt'
+          ]);
+        allow delete: if isValidId(userId) && isValidId(projId) && isVerifiedOwner(userId);
+      }
+
+      match /ventures/{ventureId} {
+        allow get: if isValidId(userId) && isValidId(ventureId) && isOwner(userId);
+        allow list: if isValidId(userId) && isOwner(userId) && resource.data.ownerId == request.auth.uid;
+        allow create: if isValidId(userId) && isValidId(ventureId) && isVerifiedOwner(userId)
+          && isValidVenture(incoming(), userId)
+          && incoming().updatedAt == request.time;
+        allow update: if isValidId(userId) && isValidId(ventureId) && isVerifiedOwner(userId)
+          && isValidVenture(incoming(), userId)
+          && incoming().ownerId == existing().ownerId
+          && incoming().updatedAt == request.time
+          && incoming().diff(existing()).affectedKeys().hasOnly([
+            'ventureName', 'problemStatement', 'canvas', 'validationChecklist', 'updatedAt'
+          ]);
+        allow delete: if isValidId(userId) && isValidId(ventureId) && isVerifiedOwner(userId);
+      }
+    }
+  }
+}

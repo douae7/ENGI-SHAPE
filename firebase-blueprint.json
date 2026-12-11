@@ -1,0 +1,195 @@
+{
+  "entities": {
+    "StudentProfile": {
+      "title": "StudentProfile",
+      "description": "Engineering student profile and personalized 5-step onboarding preferences.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "fullName": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "email": { "type": "string", "format": "email", "maxLength": 200 },
+        "country": { "type": "string", "maxLength": 100 },
+        "university": { "type": "string", "maxLength": 160 },
+        "engineeringSchool": { "type": "string", "maxLength": 160 },
+        "specialization": { "type": "string", "maxLength": 120 },
+        "academicLevel": { "type": "string", "maxLength": 80 },
+        "academicYear": { "type": "string", "maxLength": 60 },
+        "graduationYear": { "type": "string", "maxLength": 20 },
+        "preferredLanguage": { "type": "string", "maxLength": 40 },
+        "technicalSkills": { "type": "array" },
+        "softSkills": { "type": "array" },
+        "managerialSkills": { "type": "array" },
+        "skillProficiencies": { "type": "object" },
+        "interests": { "type": "array" },
+        "desiredIndustry": { "type": "string", "maxLength": 120 },
+        "careerGoals": { "type": "array" },
+        "skillsToImprove": { "type": "array" },
+        "currentObjective": { "type": "string", "maxLength": 300 },
+        "theme": { "type": "string", "enum": ["light", "dark"] },
+        "onboardingCompleted": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "fullName", "onboardingCompleted", "createdAt", "updatedAt"]
+    },
+    "DevelopmentProgress": {
+      "title": "DevelopmentProgress",
+      "description": "Student skill mastery, challenge completions, and roadmap stage progress.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "completedSkillIds": { "type": "array" },
+        "completedStepKeys": { "type": "array" },
+        "completedChallengeIds": { "type": "array" },
+        "completedRoadmapStages": { "type": "array" },
+        "customObjectives": { "type": "array" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "updatedAt"]
+    },
+    "AcademicDocument": {
+      "title": "AcademicDocument",
+      "description": "Document created in Academic Writing Lab or refined in AI Writing Assistant.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "title": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "docType": { "type": "string", "maxLength": 80 },
+        "content": { "type": "string", "maxLength": 60000 },
+        "improvedContent": { "type": "string", "maxLength": 60000 },
+        "status": { "type": "string", "enum": ["Draft", "In Review", "Polished", "Final"] },
+        "wordCount": { "type": "number" },
+        "checklistCompleted": { "type": "array" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "title", "docType", "content", "status", "wordCount", "createdAt", "updatedAt"]
+    },
+    "OpportunityApplication": {
+      "title": "OpportunityApplication",
+      "description": "Tracked internship, scholarship, exchange, or job application.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "company": { "type": "string", "minLength": 1, "maxLength": 160 },
+        "position": { "type": "string", "minLength": 1, "maxLength": 160 },
+        "applicationType": { "type": "string", "maxLength": 80 },
+        "deadline": { "type": "string", "maxLength": 40 },
+        "appliedDate": { "type": "string", "maxLength": 40 },
+        "requiredDocs": { "type": "array" },
+        "notes": { "type": "string", "maxLength": 4000 },
+        "status": {
+          "type": "string",
+          "enum": ["Interested", "Preparing", "Applied", "Under Review", "Interview", "Accepted", "Rejected"]
+        },
+        "opportunityId": { "type": "string", "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "company", "position", "applicationType", "status", "createdAt", "updatedAt"]
+    },
+    "SavedOpportunity": {
+      "title": "SavedOpportunity",
+      "description": "Bookmarked global opportunity reference.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "opportunityId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "title": { "type": "string", "maxLength": 200 },
+        "organization": { "type": "string", "maxLength": 160 },
+        "category": { "type": "string", "maxLength": 80 },
+        "deadline": { "type": "string", "maxLength": 40 },
+        "savedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "opportunityId", "title", "savedAt"]
+    },
+    "PortfolioEntry": {
+      "title": "PortfolioEntry",
+      "description": "Portfolio item (skill, project, internship, certification, achievement, language, experience).",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "kind": {
+          "type": "string",
+          "enum": ["skill", "project", "internship", "certification", "achievement", "language", "experience"]
+        },
+        "title": { "type": "string", "minLength": 1, "maxLength": 160 },
+        "organization": { "type": "string", "maxLength": 160 },
+        "period": { "type": "string", "maxLength": 80 },
+        "description": { "type": "string", "maxLength": 2500 },
+        "tags": { "type": "array" },
+        "link": { "type": "string", "maxLength": 300 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "kind", "title", "createdAt", "updatedAt"]
+    },
+    "ResearchProject": {
+      "title": "ResearchProject",
+      "description": "Guided research methodology project draft.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "title": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "topic": { "type": "string", "maxLength": 500 },
+        "problemStatement": { "type": "string", "maxLength": 4000 },
+        "researchQuestion": { "type": "string", "maxLength": 2000 },
+        "hypothesis": { "type": "string", "maxLength": 3000 },
+        "methodology": { "type": "string", "maxLength": 4000 },
+        "citationStyle": { "type": "string", "enum": ["IEEE", "APA"] },
+        "completedLessons": { "type": "array" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "title", "citationStyle", "createdAt", "updatedAt"]
+    },
+    "VentureWorkspace": {
+      "title": "VentureWorkspace",
+      "description": "Business Model Canvas and startup validation checklist.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "ventureName": { "type": "string", "maxLength": 160 },
+        "problemStatement": { "type": "string", "maxLength": 2000 },
+        "canvas": { "type": "object" },
+        "validationChecklist": { "type": "array" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "ventureName", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/StudentProfile" },
+      "description": "Private student profile and 5-step onboarding data"
+    },
+    "/users/{userId}/progress/{progressId}": {
+      "schema": { "$ref": "#/entities/DevelopmentProgress" },
+      "description": "User-owned skill mastery, challenge completions, and roadmap stage progress"
+    },
+    "/users/{userId}/documents/{docId}": {
+      "schema": { "$ref": "#/entities/AcademicDocument" },
+      "description": "User-owned academic and professional documents"
+    },
+    "/users/{userId}/applications/{appId}": {
+      "schema": { "$ref": "#/entities/OpportunityApplication" },
+      "description": "User-owned tracked internship, job, and scholarship applications"
+    },
+    "/users/{userId}/savedOpportunities/{oppId}": {
+      "schema": { "$ref": "#/entities/SavedOpportunity" },
+      "description": "User-owned bookmarked opportunities"
+    },
+    "/users/{userId}/portfolio/{itemId}": {
+      "schema": { "$ref": "#/entities/PortfolioEntry" },
+      "description": "User-owned portfolio entries"
+    },
+    "/users/{userId}/researchProjects/{projId}": {
+      "schema": { "$ref": "#/entities/ResearchProject" },
+      "description": "User-owned research methodology projects"
+    },
+    "/users/{userId}/ventures/{ventureId}": {
+      "schema": { "$ref": "#/entities/VentureWorkspace" },
+      "description": "User-owned entrepreneurship canvas and validation data"
+    }
+  }
+}

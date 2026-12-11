@@ -1,0 +1,101 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+4 0 obj
+<< /Length 1971 >>
+stream
+BT
+/F2 16 Tf
+1 0 0 1 54 748 Tm
+(Engineering Research Methodology & Citation Guide) Tj
+/F1 10 Tf
+1 0 0 1 54 728 Tm
+(Research Question Formulation, Study Design, Evidence Alignment & IEEE/APA Formatting) Tj
+/F1 9 Tf
+1 0 0 1 54 714 Tm
+(EngiShape Structured Learning Resource — Built-in Reference Guide \(Verify institutional criteria when required\)) Tj
+/F1 10 Tf
+1 0 0 1 54 700 Tm
+(------------------------------------------------------------------------------------) Tj
+/F1 10 Tf
+1 0 0 1 54 686 Tm
+() Tj
+/F2 12 Tf
+1 0 0 1 54 672 Tm
+(1. Formulating a Testable Research Question) Tj
+/F1 10 Tf
+1 0 0 1 54 655 Tm
+(Check FINER criteria: Feasible, Interesting, Novel, Ethical, Relevant.) Tj
+/F1 10 Tf
+1 0 0 1 54 641 Tm
+(Use PICO / Engineering Variant: Target System \(P\), Proposed Intervention/Algorithm) Tj
+/F1 10 Tf
+1 0 0 1 54 627 Tm
+(\(I\), Baseline Comparison \(C\), Quantitative Metric \(O\).) Tj
+/F1 10 Tf
+1 0 0 1 54 613 Tm
+() Tj
+/F2 12 Tf
+1 0 0 1 54 599 Tm
+(2. Objective -> Method -> Conclusion Alignment) Tj
+/F1 10 Tf
+1 0 0 1 54 582 Tm
+(- Every stated research objective must map to an explicit experimental setup,) Tj
+/F1 10 Tf
+1 0 0 1 54 568 Tm
+(dataset/instrument, evaluation metric, and statistical/ablation check.) Tj
+/F1 10 Tf
+1 0 0 1 54 554 Tm
+(- Never generalize conclusions beyond tested conditions, sample sizes, or hardware) Tj
+/F1 10 Tf
+1 0 0 1 54 540 Tm
+(constraints.) Tj
+/F1 10 Tf
+1 0 0 1 54 526 Tm
+() Tj
+/F2 12 Tf
+1 0 0 1 54 512 Tm
+(3. IEEE vs APA Citation Quick Reference) Tj
+/F1 10 Tf
+1 0 0 1 54 495 Tm
+(- IEEE In-Text: Bracketed numbers in order of appearance, e.g., [1], [2].) Tj
+/F1 10 Tf
+1 0 0 1 54 481 Tm
+(Reference: A. Author, "Article title," Journal, vol. X, no. Y, pp. Z, Year.) Tj
+/F1 10 Tf
+1 0 0 1 54 467 Tm
+(- APA In-Text: \(Author, Year\). Reference: Author, A. \(Year\). Article title.) Tj
+/F1 10 Tf
+1 0 0 1 54 453 Tm
+(Journal, Volume\(Issue\), Pages. DOI.) Tj
+1 0 0 1 54 34 Tm /F1 8 Tf (EngiShape Educational Guide | Page 1 of 1) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Type /Catalog /Pages 3 0 R >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000000154 00000 n 
+0000000211 00000 n 
+0000002234 00000 n 
+0000002370 00000 n 
+trailer
+<< /Size 7 /Root 6 0 R >>
+startxref
+2419
+%%EOF

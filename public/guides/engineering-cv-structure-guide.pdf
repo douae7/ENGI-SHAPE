@@ -1,0 +1,110 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+4 0 obj
+<< /Length 2109 >>
+stream
+BT
+/F2 16 Tf
+1 0 0 1 54 748 Tm
+(Engineering CV & Portfolio Structure Guide) Tj
+/F1 10 Tf
+1 0 0 1 54 728 Tm
+(ATS-Clean Formatting, Action-Impact Bullets & LinkedIn Alignment \(Non-AI Reference\)) Tj
+/F1 9 Tf
+1 0 0 1 54 714 Tm
+(EngiShape Structured Learning Resource — Built-in Reference Guide \(Verify institutional criteria when required\)) Tj
+/F1 10 Tf
+1 0 0 1 54 700 Tm
+(------------------------------------------------------------------------------------) Tj
+/F1 10 Tf
+1 0 0 1 54 686 Tm
+() Tj
+/F2 12 Tf
+1 0 0 1 54 672 Tm
+(1. Clean 1-Page Engineering CV Layout) Tj
+/F1 10 Tf
+1 0 0 1 54 655 Tm
+(Sections in recommended order: Header \(Name, City, Email, GitHub, LinkedIn\) ->) Tj
+/F1 10 Tf
+1 0 0 1 54 641 Tm
+(Education -> Technical Skills \(grouped cleanly\) -> Experience / Internships -> Key) Tj
+/F1 10 Tf
+1 0 0 1 54 627 Tm
+(Engineering Projects -> Languages & Certifications.) Tj
+/F1 10 Tf
+1 0 0 1 54 613 Tm
+(Use a single-column clean font, consistent dates, and zero decorative progress) Tj
+/F1 10 Tf
+1 0 0 1 54 599 Tm
+(bars or skill percentage ratings.) Tj
+/F1 10 Tf
+1 0 0 1 54 585 Tm
+() Tj
+/F2 12 Tf
+1 0 0 1 54 571 Tm
+(2. Impact Bullet Formula \(Action + Context + Result\)) Tj
+/F1 10 Tf
+1 0 0 1 54 554 Tm
+(Formula: [Strong Verb] + [What You Built / Tooling] + [Measured Engineering) Tj
+/F1 10 Tf
+1 0 0 1 54 540 Tm
+(Outcome].) Tj
+/F1 10 Tf
+1 0 0 1 54 526 Tm
+(Weak: "Worked on backend API for student portal." Strong: "Built REST API) Tj
+/F1 10 Tf
+1 0 0 1 54 512 Tm
+(endpoints in TypeScript and PostgreSQL, cutting dashboard query latency from 420ms) Tj
+/F1 10 Tf
+1 0 0 1 54 498 Tm
+(to 95ms.") Tj
+/F1 10 Tf
+1 0 0 1 54 484 Tm
+() Tj
+/F2 12 Tf
+1 0 0 1 54 470 Tm
+(3. Self-Audit Checklist Before Sending) Tj
+/F1 10 Tf
+1 0 0 1 54 453 Tm
+(- Zero fabricated metrics, unlisted skills you cannot defend in an interview, or) Tj
+/F1 10 Tf
+1 0 0 1 54 439 Tm
+(typos.) Tj
+/F1 10 Tf
+1 0 0 1 54 425 Tm
+(- GitHub/portfolio links open cleanly and show READMEs with architecture notes and) Tj
+/F1 10 Tf
+1 0 0 1 54 411 Tm
+(setup instructions.) Tj
+1 0 0 1 54 34 Tm /F1 8 Tf (EngiShape Educational Guide | Page 1 of 1) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Type /Catalog /Pages 3 0 R >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000000154 00000 n 
+0000000211 00000 n 
+0000002372 00000 n 
+0000002508 00000 n 
+trailer
+<< /Size 7 /Root 6 0 R >>
+startxref
+2557
+%%EOF

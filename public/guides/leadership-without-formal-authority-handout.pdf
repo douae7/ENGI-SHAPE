@@ -1,0 +1,118 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 4582 >>
+stream
+0.21 0.50 0.72 RG 54 770 m 558 770 l 1.5 w S
+BT
+0.21 0.50 0.72 rg /F2 9 Tf 1 0 0 1 54 746 Tm (ENGISHAPE LEADERSHIP CURRICULUM | COURSE HANDOUT) Tj
+0.09 0.20 0.30 rg /F2 18 Tf 1 0 0 1 54 732 Tm (Leadership Without Formal Authority) Tj
+0.35 0.45 0.54 rg /F1 10.5 Tf 1 0 0 1 54 708 Tm (How engineering students align peers, frame constraints, and lead project groups) Tj
+0.35 0.45 0.54 rg /F1 10.5 Tf 1 0 0 1 54 693 Tm (without job titles.) Tj
+0.16 0.37 0.57 rg /F2 12.5 Tf 1 0 0 1 54 668 Tm (1. What Is Leadership Without Formal Authority?) Tj
+0.09 0.20 0.30 rg /F1 10.5 Tf 1 0 0 1 54 650 Tm (In university lab groups, robotics clubs, hackathons, and early engineering) Tj
+0.09 0.20 0.30 rg /F1 10.5 Tf 1 0 0 1 54 635.5 Tm (internships, nobody gives you the power to grade teammates or force them to obey) Tj
+0.09 0.20 0.30 rg /F1 10.5 Tf 1 0 0 1 54 621 Tm (orders. Yet strong projects still depend on someone creating shared clarity. Leading) Tj
+0.09 0.20 0.30 rg /F1 10.5 Tf 1 0 0 1 54 606.5 Tm (without formal authority means earning trust through preparation, transparent) Tj
+0.09 0.20 0.30 rg /F1 10.5 Tf 1 0 0 1 54 592 Tm (decision framing, and helping teammates unblock their work.) Tj
+0.16 0.37 0.57 rg /F2 12.5 Tf 1 0 0 1 54 569.5 Tm (2. Three Core Pillars in University Project Groups) Tj
+0.09 0.20 0.30 rg /F1 10.5 Tf 1 0 0 1 54 551.5 Tm (Pillar A - Frame the Mission and Constraints First: Confusion often looks like) Tj
+0.09 0.20 0.30 rg /F1 10.5 Tf 1 0 0 1 54 537 Tm (laziness. When a 5-person capstone group argues in circles, ask three grounding) Tj
+0.09 0.20 0.30 rg /F1 10.5 Tf 1 0 0 1 54 522.5 Tm (questions: What exact demo must work by deadline? What technical constraints cannot) Tj
+0.09 0.20 0.30 rg /F1 10.5 Tf 1 0 0 1 54 508 Tm (break \(budget, weight, API format\)? And who owns each interface?) Tj
+0.09 0.20 0.30 rg /F1 10.5 Tf 1 0 0 1 54 489.5 Tm (Pillar B - Separate One-Way-Door vs Two-Way-Door Decisions: Not every choice) Tj
+0.09 0.20 0.30 rg /F1 10.5 Tf 1 0 0 1 54 475 Tm (deserves a 2-hour debate.) Tj
+0.09 0.20 0.30 rg /F1 10.5 Tf 1 0 0 1 54 460.5 Tm (- Two-Way-Door Decision \(Reversible\): Easy and cheap to change later. Example:) Tj
+0.09 0.20 0.30 rg /F1 10.5 Tf 1 0 0 1 54 446.5 Tm (choosing a dashboard color scheme, chart library, or internal test folder layout.) Tj
+0.09 0.20 0.30 rg /F1 10.5 Tf 1 0 0 1 54 432.5 Tm (Decide fast, test it with teammates, and adjust if needed.) Tj
+0.09 0.20 0.30 rg /F1 10.5 Tf 1 0 0 1 54 418.5 Tm (- One-Way-Door Decision \(Hard to Reverse\): Expensive or painful to undo once built.) Tj
+0.09 0.20 0.30 rg /F1 10.5 Tf 1 0 0 1 54 404.5 Tm (Example: locking the hardware telemetry packet schema shared across PCB, firmware,) Tj
+0.09 0.20 0.30 rg /F1 10.5 Tf 1 0 0 1 54 390.5 Tm (and cloud teams 3 weeks before grading. Review carefully, write down trade-offs, and) Tj
+0.09 0.20 0.30 rg /F1 10.5 Tf 1 0 0 1 54 376.5 Tm (confirm agreement before committing.) Tj
+0.09 0.20 0.30 rg /F1 10.5 Tf 1 0 0 1 54 358.5 Tm (Pillar C - Peer Accountability Without Bossiness: Instead of ordering someone \("Do) Tj
+0.09 0.20 0.30 rg /F1 10.5 Tf 1 0 0 1 54 344 Tm (your part by Friday"\), focus on shared milestones and curiosity \("Our UI demo needs) Tj
+0.09 0.20 0.30 rg /F1 10.5 Tf 1 0 0 1 54 329.5 Tm (the sensor JSON format by Thursday to test live plots - what support do you need) Tj
+0.09 0.20 0.30 rg /F1 10.5 Tf 1 0 0 1 54 315 Tm (from us to hit that?"\).) Tj
+0.16 0.37 0.57 rg /F2 12.5 Tf 1 0 0 1 54 292.5 Tm (3. Concrete University Group Case Example) Tj
+0.09 0.20 0.30 rg /F1 10.5 Tf 1 0 0 1 54 274.5 Tm (Scenario: Midway through a semester Smart Grid project, 2 teammates stopped talking) Tj
+0.09 0.20 0.30 rg /F1 10.5 Tf 1 0 0 1 54 260.5 Tm (in the group chat because firmware and web teams kept changing sensor field names.) Tj
+0.09 0.20 0.30 rg /F1 10.5 Tf 1 0 0 1 54 246.5 Tm (Nobody had an official leader title.) Tj
+0.09 0.20 0.30 rg /F1 10.5 Tf 1 0 0 1 54 232.5 Tm (Peer-Leader Action: One student drafted a 1-page shared interface table listing the) Tj
+0.09 0.20 0.30 rg /F1 10.5 Tf 1 0 0 1 54 218.5 Tm (exact 5 JSON keys \(One-Way-Door contract\), kept internal backend scripts flexible) Tj
+0.09 0.20 0.30 rg /F1 10.5 Tf 1 0 0 1 54 204.5 Tm (\(Two-Way-Door\), held a 15-minute alignment call asking each teammate what blocked) Tj
+0.09 0.20 0.30 rg /F1 10.5 Tf 1 0 0 1 54 190.5 Tm (them, and verified one live sample reading together.) Tj
+ET
+0.82 0.89 0.94 RG 54 44 m 558 44 l 0.75 w S
+BT 0.44 0.53 0.60 rg /F1 8.5 Tf 1 0 0 1 54 30 Tm (EngiShape Course Handout | Leadership Without Formal Authority) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 3324 >>
+stream
+0.21 0.50 0.72 RG 54 770 m 558 770 l 1.5 w S
+BT
+0.16 0.37 0.57 rg /F2 12.5 Tf 1 0 0 1 54 746 Tm (4. Practical Exercise & Self-Check Tool) Tj
+0.09 0.20 0.30 rg /F1 10.5 Tf 1 0 0 1 54 728 Tm (Situation: Three weeks before your final presentation, your 5-person university) Tj
+0.09 0.20 0.30 rg /F1 10.5 Tf 1 0 0 1 54 713.5 Tm (group has missed two weekly check-ins. Meetings go off-topic, and two quiet members) Tj
+0.09 0.20 0.30 rg /F1 10.5 Tf 1 0 0 1 54 699 Tm (have stopped pushing code.) Tj
+0.09 0.20 0.30 rg /F2 11 Tf 1 0 0 1 54 678.5 Tm (Step-by-Step Peer Leadership Action Checklist:) Tj
+0.09 0.20 0.30 rg /F1 10.5 Tf 1 0 0 1 54 662.5 Tm ([ ] 1. Reach out privately in 1-on-1 messages with empathy \(ask what feels unclear) Tj
+0.09 0.20 0.30 rg /F1 10.5 Tf 1 0 0 1 54 648 Tm (or overwhelming rather than blaming publicly\).) Tj
+0.09 0.20 0.30 rg /F1 10.5 Tf 1 0 0 1 54 633.5 Tm ([ ] 2. Write a short 3-point mission & constraint summary \(exact deadline, minimum) Tj
+0.09 0.20 0.30 rg /F1 10.5 Tf 1 0 0 1 54 619 Tm (working demo scope, shared interface contract\).) Tj
+0.09 0.20 0.30 rg /F1 10.5 Tf 1 0 0 1 54 604.5 Tm ([ ] 3. Label One-Way-Door decisions \(e.g., database/API contract\) vs Two-Way-Door) Tj
+0.09 0.20 0.30 rg /F1 10.5 Tf 1 0 0 1 54 590 Tm (experiments \(e.g., UI polish\) so debates end quickly.) Tj
+0.09 0.20 0.30 rg /F1 10.5 Tf 1 0 0 1 54 575.5 Tm ([ ] 4. Slice each missing deliverable into small 2-to-4 hour tasks with clear) Tj
+0.09 0.20 0.30 rg /F1 10.5 Tf 1 0 0 1 54 561 Tm (handoff owners and a supportive pairing check-in.) Tj
+0.09 0.20 0.30 rg /F1 10.5 Tf 1 0 0 1 54 546.5 Tm ([ ] 5. Share credit visibly when teammates ship fixes, reinforcing psychological) Tj
+0.09 0.20 0.30 rg /F1 10.5 Tf 1 0 0 1 54 532 Tm (safety.) Tj
+0.16 0.37 0.57 rg /F2 12.5 Tf 1 0 0 1 54 507.5 Tm (5. Quick Revision Summary \(Flashcard Reference\)) Tj
+0.09 0.20 0.30 rg /F2 10.5 Tf 1 0 0 1 54 489.5 Tm (Q: What is the difference between a one-way-door decision and a two-way-door) Tj
+0.09 0.20 0.30 rg /F2 10.5 Tf 1 0 0 1 54 475.5 Tm (decision?) Tj
+0.09 0.20 0.30 rg /F1 10.5 Tf 1 0 0 1 54 461.5 Tm (A: A one-way-door decision is difficult or expensive to reverse, so it needs careful) Tj
+0.09 0.20 0.30 rg /F1 10.5 Tf 1 0 0 1 54 447.5 Tm (team review before acting \(e.g., locking a shared hardware-software protocol\). A) Tj
+0.09 0.20 0.30 rg /F1 10.5 Tf 1 0 0 1 54 433.5 Tm (two-way-door decision is easy to reverse, so the group can test it quickly and) Tj
+0.09 0.20 0.30 rg /F1 10.5 Tf 1 0 0 1 54 419.5 Tm (adjust \(e.g., changing a chart layout or button label\).) Tj
+0.09 0.20 0.30 rg /F2 10.5 Tf 1 0 0 1 54 399.5 Tm (Q: How do you create accountability in a student group when you are not the) Tj
+0.09 0.20 0.30 rg /F2 10.5 Tf 1 0 0 1 54 385.5 Tm (professor or manager?) Tj
+0.09 0.20 0.30 rg /F1 10.5 Tf 1 0 0 1 54 371.5 Tm (A: Make dependencies visible around a shared demo milestone, agree voluntarily on) Tj
+0.09 0.20 0.30 rg /F1 10.5 Tf 1 0 0 1 54 357.5 Tm (who owns each handoff, check in privately on blockers, and model reliability by) Tj
+0.09 0.20 0.30 rg /F1 10.5 Tf 1 0 0 1 54 343.5 Tm (delivering your own shared notes early.) Tj
+ET
+0.82 0.89 0.94 RG 54 44 m 558 44 l 0.75 w S
+BT 0.44 0.53 0.60 rg /F1 8.5 Tf 1 0 0 1 54 30 Tm (EngiShape Course Handout | Leadership Without Formal Authority) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000004899 00000 n 
+0000005035 00000 n 
+0000008410 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+8546
+%%EOF

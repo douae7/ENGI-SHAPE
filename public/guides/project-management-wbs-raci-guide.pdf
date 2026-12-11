@@ -1,0 +1,98 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+4 0 obj
+<< /Length 1836 >>
+stream
+BT
+/F2 16 Tf
+1 0 0 1 54 748 Tm
+(Engineering Project Management Field Guide) Tj
+/F1 10 Tf
+1 0 0 1 54 728 Tm
+(Work Breakdown Structure \(WBS\), Critical Path, RACI Matrices & Risk Registers) Tj
+/F1 9 Tf
+1 0 0 1 54 714 Tm
+(EngiShape Structured Learning Resource — Built-in Reference Guide \(Verify institutional criteria when required\)) Tj
+/F1 10 Tf
+1 0 0 1 54 700 Tm
+(------------------------------------------------------------------------------------) Tj
+/F1 10 Tf
+1 0 0 1 54 686 Tm
+() Tj
+/F2 12 Tf
+1 0 0 1 54 672 Tm
+(1. Work Breakdown Structure \(WBS\) & Estimation) Tj
+/F1 10 Tf
+1 0 0 1 54 655 Tm
+(Decompose deliverables into verifiable work packages taking 4 to 24 hours each) Tj
+/F1 10 Tf
+1 0 0 1 54 641 Tm
+(with an explicit Definition of Done \(DoD\).) Tj
+/F1 10 Tf
+1 0 0 1 54 627 Tm
+(Identify critical-path dependencies early and maintain a 15-20% schedule buffer) Tj
+/F1 10 Tf
+1 0 0 1 54 613 Tm
+(around hardware bring-up and external API integrations.) Tj
+/F1 10 Tf
+1 0 0 1 54 599 Tm
+() Tj
+/F2 12 Tf
+1 0 0 1 54 585 Tm
+(2. RACI Accountability Matrix) Tj
+/F1 10 Tf
+1 0 0 1 54 568 Tm
+(- Responsible \(R\): Executes the task. Accountable \(A\): Exactly ONE owner per) Tj
+/F1 10 Tf
+1 0 0 1 54 554 Tm
+(deliverable who signs off.) Tj
+/F1 10 Tf
+1 0 0 1 54 540 Tm
+(- Consulted \(C\): Subject-matter reviewers providing two-way input. Informed \(I\):) Tj
+/F1 10 Tf
+1 0 0 1 54 526 Tm
+(Stakeholders updated on milestones.) Tj
+/F1 10 Tf
+1 0 0 1 54 512 Tm
+() Tj
+/F2 12 Tf
+1 0 0 1 54 498 Tm
+(3. Risk Register & Mitigation Triggers) Tj
+/F1 10 Tf
+1 0 0 1 54 481 Tm
+(Score each risk by Likelihood \(1-5\) x Impact \(1-5\). Pair every high-score item) Tj
+/F1 10 Tf
+1 0 0 1 54 467 Tm
+(with a preventive action, an observable trigger, and a fallback contingency plan.) Tj
+1 0 0 1 54 34 Tm /F1 8 Tf (EngiShape Educational Guide | Page 1 of 1) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Type /Catalog /Pages 3 0 R >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000000154 00000 n 
+0000000211 00000 n 
+0000002099 00000 n 
+0000002235 00000 n 
+trailer
+<< /Size 7 /Root 6 0 R >>
+startxref
+2284
+%%EOF

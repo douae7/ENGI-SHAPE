@@ -1,0 +1,119 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+4 0 obj
+<< /Length 2334 >>
+stream
+BT
+/F2 16 Tf
+1 0 0 1 54 748 Tm
+(Hard Skills Technical Study Guide) Tj
+/F1 10 Tf
+1 0 0 1 54 728 Tm
+(Algorithms, Systems Architecture, Applied ML & Security Foundations) Tj
+/F1 9 Tf
+1 0 0 1 54 714 Tm
+(EngiShape Structured Learning Resource — Built-in Reference Guide \(Verify institutional criteria when required\)) Tj
+/F1 10 Tf
+1 0 0 1 54 700 Tm
+(------------------------------------------------------------------------------------) Tj
+/F1 10 Tf
+1 0 0 1 54 686 Tm
+() Tj
+/F2 12 Tf
+1 0 0 1 54 672 Tm
+(1. Complexity & Data Structure Selection) Tj
+/F1 10 Tf
+1 0 0 1 54 655 Tm
+(Always justify Big-O time and memory bounds against expected input sizes before) Tj
+/F1 10 Tf
+1 0 0 1 54 641 Tm
+(optimizing code.) Tj
+/F1 10 Tf
+1 0 0 1 54 627 Tm
+(Key trade-offs: Hash maps offer O\(1\) average lookup without order; balanced trees) Tj
+/F1 10 Tf
+1 0 0 1 54 613 Tm
+(\(O\(log n\)\) preserve range queries; adjacency lists suit sparse graphs while) Tj
+/F1 10 Tf
+1 0 0 1 54 599 Tm
+(matrices suit dense O\(1\) edge checks.) Tj
+/F1 10 Tf
+1 0 0 1 54 585 Tm
+() Tj
+/F2 12 Tf
+1 0 0 1 54 571 Tm
+(2. Database & API Reliability Checklist) Tj
+/F1 10 Tf
+1 0 0 1 54 554 Tm
+(- Index foreign keys and high-selectivity WHERE predicates; verify query plans) Tj
+/F1 10 Tf
+1 0 0 1 54 540 Tm
+(with EXPLAIN ANALYZE.) Tj
+/F1 10 Tf
+1 0 0 1 54 526 Tm
+(- Separate stateless API handlers from stateful persistence layers and validate) Tj
+/F1 10 Tf
+1 0 0 1 54 512 Tm
+(every boundary schema.) Tj
+/F1 10 Tf
+1 0 0 1 54 498 Tm
+(- Define p95 latency targets, timeout budgets, and idempotency keys on mutating) Tj
+/F1 10 Tf
+1 0 0 1 54 484 Tm
+(endpoints.) Tj
+/F1 10 Tf
+1 0 0 1 54 470 Tm
+() Tj
+/F2 12 Tf
+1 0 0 1 54 456 Tm
+(3. Applied ML & Security Validation) Tj
+/F1 10 Tf
+1 0 0 1 54 439 Tm
+(- Split train/validation/test sets BEFORE any feature scaling or imputation to) Tj
+/F1 10 Tf
+1 0 0 1 54 425 Tm
+(prevent data leakage.) Tj
+/F1 10 Tf
+1 0 0 1 54 411 Tm
+(- Compare against a trivial baseline \(e.g., majority class or linear regression\)) Tj
+/F1 10 Tf
+1 0 0 1 54 397 Tm
+(before adding complex neural architectures.) Tj
+/F1 10 Tf
+1 0 0 1 54 383 Tm
+(- Enforce OWASP baselines: parameterized queries, least-privilege IAM, explicit) Tj
+/F1 10 Tf
+1 0 0 1 54 369 Tm
+(output encoding, and secret isolation.) Tj
+1 0 0 1 54 34 Tm /F1 8 Tf (EngiShape Educational Guide | Page 1 of 1) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Type /Catalog /Pages 3 0 R >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000000154 00000 n 
+0000000211 00000 n 
+0000002597 00000 n 
+0000002733 00000 n 
+trailer
+<< /Size 7 /Root 6 0 R >>
+startxref
+2782
+%%EOF

@@ -1,0 +1,104 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+4 0 obj
+<< /Length 2017 >>
+stream
+BT
+/F2 16 Tf
+1 0 0 1 54 748 Tm
+(Engineering Soft Skills & Workplace Playbook) Tj
+/F1 10 Tf
+1 0 0 1 54 728 Tm
+(Technical Communication, Active Listening, Conflict Resolution & Defense Readiness) Tj
+/F1 9 Tf
+1 0 0 1 54 714 Tm
+(EngiShape Structured Learning Resource — Built-in Reference Guide \(Verify institutional criteria when required\)) Tj
+/F1 10 Tf
+1 0 0 1 54 700 Tm
+(------------------------------------------------------------------------------------) Tj
+/F1 10 Tf
+1 0 0 1 54 686 Tm
+() Tj
+/F2 12 Tf
+1 0 0 1 54 672 Tm
+(1. Structured Technical Communication \(BLUF\)) Tj
+/F1 10 Tf
+1 0 0 1 54 655 Tm
+(Use Bottom Line Up Front \(BLUF\): state the decision, finding, or blocker in the) Tj
+/F1 10 Tf
+1 0 0 1 54 641 Tm
+(first two sentences, followed by quantified impact and proposed options.) Tj
+/F1 10 Tf
+1 0 0 1 54 627 Tm
+(Tailor depth to the listener: executives need scope/cost/risk trade-offs; fellow) Tj
+/F1 10 Tf
+1 0 0 1 54 613 Tm
+(engineers need interfaces, failure modes, and benchmarks.) Tj
+/F1 10 Tf
+1 0 0 1 54 599 Tm
+() Tj
+/F2 12 Tf
+1 0 0 1 54 585 Tm
+(2. Constructive Code & Design Reviews) Tj
+/F1 10 Tf
+1 0 0 1 54 568 Tm
+(- Critique artifacts, not people: ask "What happens under concurrent writes?") Tj
+/F1 10 Tf
+1 0 0 1 54 554 Tm
+(instead of "You missed locking".) Tj
+/F1 10 Tf
+1 0 0 1 54 540 Tm
+(- Separate blocking correctness/security issues from non-blocking style) Tj
+/F1 10 Tf
+1 0 0 1 54 526 Tm
+(preferences using clear labels like [Blocking] and [Nit].) Tj
+/F1 10 Tf
+1 0 0 1 54 512 Tm
+() Tj
+/F2 12 Tf
+1 0 0 1 54 498 Tm
+(3. Project Defense & Q&A Strategy) Tj
+/F1 10 Tf
+1 0 0 1 54 481 Tm
+(- Structure slides as Problem -> Constraints -> Architecture Trade-offs ->) Tj
+/F1 10 Tf
+1 0 0 1 54 467 Tm
+(Measured Validation -> Limitations.) Tj
+/F1 10 Tf
+1 0 0 1 54 453 Tm
+(- When challenged on a limitation, acknowledge scope boundaries transparently and) Tj
+/F1 10 Tf
+1 0 0 1 54 439 Tm
+(present concrete next experiments.) Tj
+1 0 0 1 54 34 Tm /F1 8 Tf (EngiShape Educational Guide | Page 1 of 1) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Type /Catalog /Pages 3 0 R >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000000154 00000 n 
+0000000211 00000 n 
+0000002280 00000 n 
+0000002416 00000 n 
+trailer
+<< /Size 7 /Root 6 0 R >>
+startxref
+2465
+%%EOF

@@ -1,0 +1,6 @@
+{
+  "name": "ELEVATE",
+  "description": "AI-powered academic writing, scientific research, and career growth platform for engineering students and young graduates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
